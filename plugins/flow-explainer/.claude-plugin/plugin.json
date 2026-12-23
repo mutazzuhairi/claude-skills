@@ -1,0 +1,6 @@
+{
+  "name": "flow-explainer",
+  "version": "1.0.0",
+  "description": "Explains how a system or business process works as an interactive page: a real screenshot, where to click and one short sentence at every step.",
+  "author": { "name": "Mutaz Zuhairi" }
+}

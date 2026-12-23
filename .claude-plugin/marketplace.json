@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mutaz-skills",
+  "description": "Claude Code skills by Mutaz Zuhairi",
+  "owner": { "name": "Mutaz Zuhairi" },
+  "plugins": [
+    {
+      "name": "flow-explainer",
+      "description": "Explains how a system or business process works as an interactive page: a real screenshot, where to click and one short sentence at every step.",
+      "source": "./plugins/flow-explainer",
+      "category": "productivity"
+    }
+  ]
+}
